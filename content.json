@@ -366,23 +366,6 @@
         "gallery": false
       },
       {
-        "id": "h.40bad140af4f9322_0",
-        "accordion": true,
-        "title": "Aufgabe FET",
-        "anchor": "h.g2kkcltabmav",
-        "cells": [
-          {
-            "blocks": [
-              {
-                "type": "html",
-                "html": "<p><strong>Vorbereitung</strong></p><ul><li><p>Baue die <a href=\"https://sites.google.com/view/elektronikimunterricht/feldefekt-transistor-fet?authuser=0\" rel=\"noopener noreferrer\" target=\"_blank\"><u>Schaltung mit dem FET</u></a> auf. Ein FET (Feldeffekttransistor) ist ein elektronischer Schalter für Lasten wie LED-Streifen oder Motoren.</p></li></ul><ul><li><p>Lade den Blink-Code aus den Beispielen.</p></li><li><p>Verbinde das Gate des FET mit Pin 13 des Arduino, die Source mit dem GND des Arduino.</p></li><li><p>Teste die Schaltung.</p></li></ul><br/><p><strong>Aufgabe</strong></p><ul><li><p>Ersetze LED_BUILTIN im Blink-Code durch 6 und verbinde das Gate des FET mit Pin 6. Teste die Schaltung.</p></li><li><p>Gib den Code einer KI mit der Anweisung, das Blinken mit analogWrite() an Pin 6 in ein Ein- und Ausdimmen zu verwandeln. Zum Dimmen braucht es einen PWM-Pin (auf dem Board mit ~ markiert), darum Pin 6.</p></li></ul>"
-              }
-            ]
-          }
-        ],
-        "gallery": false
-      },
-      {
         "id": "h.6e871418926883c2_86",
         "accordion": true,
         "title": "Aufgabe OLED-Display",
@@ -401,6 +384,23 @@
               {
                 "type": "html",
                 "html": "<p><strong>Aufgabe</strong></p><ul><li><p>Versuche, die Grafik anzupassen. Von Hand oder mit KI.</p></li></ul>"
+              }
+            ]
+          }
+        ],
+        "gallery": false
+      },
+      {
+        "id": "h.40bad140af4f9322_0",
+        "accordion": true,
+        "title": "Aufgabe FET",
+        "anchor": "h.g2kkcltabmav",
+        "cells": [
+          {
+            "blocks": [
+              {
+                "type": "html",
+                "html": "<p><strong>Vorbereitung</strong></p><ul><li><p>Baue die <a href=\"https://sites.google.com/view/elektronikimunterricht/feldefekt-transistor-fet?authuser=0\" rel=\"noopener noreferrer\" target=\"_blank\"><u>Schaltung mit dem FET</u></a> auf. Ein FET (Feldeffekttransistor) ist ein elektronischer Schalter für Lasten wie LED-Streifen oder Motoren.</p></li></ul><ul><li><p>Lade den Blink-Code aus den Beispielen.</p></li><li><p>Verbinde das Gate des FET mit Pin 13 des Arduino, die Source mit dem GND des Arduino.</p></li><li><p>Teste die Schaltung.</p></li></ul><figure class=\"breadboard-guide\"><div class=\"breadboard-diagram\" tabindex=\"0\" role=\"region\" aria-label=\"Schaltschema FET, bei Bedarf seitlich verschiebbar\">\n<svg viewBox=\"0 0 620 325\" role=\"img\" aria-labelledby=\"fet-title fet-description\">\n<title id=\"fet-title\">Schaltschema: Arduino schaltet eine LED &uuml;ber einen FET</title>\n<desc id=\"fet-description\">Vereinfachter Arduino Uno von oben. Pin 13 an der oberen Pinleiste ist mit dem Gate des FET IRLZ14 verbunden. Der 5-V-Pin an der unteren Stromleiste f&uuml;hrt &uuml;ber die LED zum Drain. Die Source ist mit dem GND-Pin daneben verbunden.</desc>\n<g font-family=\"Seitenschrift, Arial, sans-serif\" font-size=\"16\" fill=\"#30383a\">\n<rect x=\"20\" y=\"40\" width=\"280\" height=\"214\" rx=\"10\" fill=\"#1b6f8a\"/>\n<rect x=\"6\" y=\"62\" width=\"54\" height=\"44\" rx=\"3\" fill=\"#c9cdd0\" stroke=\"#7d8a86\"/>\n<rect x=\"6\" y=\"180\" width=\"46\" height=\"40\" rx=\"3\" fill=\"#30383a\"/>\n<rect x=\"170\" y=\"160\" width=\"110\" height=\"26\" rx=\"2\" fill=\"#30383a\"/>\n<text x=\"140\" y=\"135\" text-anchor=\"middle\" font-size=\"18\" font-weight=\"bold\" fill=\"#fff\">Arduino Uno</text>\n<rect x=\"65\" y=\"42\" width=\"122\" height=\"14\" fill=\"#202628\"/><rect x=\"191\" y=\"42\" width=\"98\" height=\"14\" fill=\"#202628\"/>\n<rect x=\"103\" y=\"232\" width=\"98\" height=\"14\" fill=\"#202628\"/><rect x=\"207\" y=\"232\" width=\"74\" height=\"14\" fill=\"#202628\"/>\n<rect x=\"69\" y=\"46\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"81\" y=\"46\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"93\" y=\"46\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"105\" y=\"46\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"117\" y=\"46\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"129\" y=\"46\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"141\" y=\"46\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"153\" y=\"46\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"165\" y=\"46\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"177\" y=\"46\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"195\" y=\"46\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"207\" y=\"46\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"219\" y=\"46\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"231\" y=\"46\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"243\" y=\"46\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"255\" y=\"46\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"267\" y=\"46\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"279\" y=\"46\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"107\" y=\"236\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"119\" y=\"236\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"131\" y=\"236\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"143\" y=\"236\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"155\" y=\"236\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"167\" y=\"236\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"179\" y=\"236\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"191\" y=\"236\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"211\" y=\"236\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"223\" y=\"236\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"235\" y=\"236\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"247\" y=\"236\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"259\" y=\"236\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/><rect x=\"271\" y=\"236\" width=\"6\" height=\"6\" fill=\"#a8aaad\"/>\n<g font-size=\"11\" fill=\"#fff\">\n<text transform=\"translate(124,62) rotate(-90)\" text-anchor=\"end\">13</text>\n<text transform=\"translate(214,62) rotate(-90)\" text-anchor=\"end\">~6</text>\n<text transform=\"translate(162,227) rotate(-90)\">5V</text>\n<text transform=\"translate(174,227) rotate(-90)\">GND</text>\n</g>\n<path d=\"M120 49V26H450V90\" stroke=\"#087d84\" stroke-width=\"4\" fill=\"none\"/>\n<path d=\"M170 239V275H450V190\" stroke=\"#245b98\" stroke-width=\"4\" fill=\"none\"/>\n<path d=\"M158 239V300H580V182\" stroke=\"#a72f2f\" stroke-width=\"4\" fill=\"none\"/>\n<path d=\"M580 150V140H500\" stroke=\"#30383a\" stroke-width=\"4\" fill=\"none\"/>\n<circle cx=\"120\" cy=\"49\" r=\"5\" fill=\"#087d84\"/><circle cx=\"158\" cy=\"239\" r=\"5\" fill=\"#a72f2f\"/><circle cx=\"170\" cy=\"239\" r=\"5\" fill=\"#245b98\"/>\n<text x=\"285\" y=\"19\" text-anchor=\"middle\" font-size=\"14\">Pin 13</text>\n<text x=\"330\" y=\"268\" text-anchor=\"middle\" fill=\"#1b5390\" font-size=\"14\">GND</text>\n<text x=\"330\" y=\"318\" text-anchor=\"middle\" fill=\"#9c2424\" font-size=\"14\">5V</text>\n<polygon points=\"566,180 594,180 580,152\" fill=\"#f2c94c\" stroke=\"#30383a\" stroke-width=\"2\"/>\n<path d=\"M566 150H594\" stroke=\"#30383a\" stroke-width=\"3\"/>\n<path d=\"M598 162L612 154M598 174L612 166\" stroke=\"#30383a\" stroke-width=\"2\"/>\n<text x=\"556\" y=\"171\" text-anchor=\"end\" font-size=\"14\">LED</text>\n<rect x=\"400\" y=\"90\" width=\"100\" height=\"100\" rx=\"8\" fill=\"#fff\" stroke=\"#30383a\" stroke-width=\"2\"/>\n<text x=\"450\" y=\"108\" text-anchor=\"middle\" font-size=\"14\">G</text>\n<text x=\"490\" y=\"145\" text-anchor=\"middle\" font-size=\"14\">D</text>\n<text x=\"442\" y=\"137\" text-anchor=\"middle\" font-weight=\"bold\">FET</text>\n<text x=\"442\" y=\"157\" text-anchor=\"middle\" font-size=\"14\">IRLZ14</text>\n<text x=\"450\" y=\"184\" text-anchor=\"middle\" font-size=\"14\">S</text>\n</g></svg></div>\n<figcaption>Vereinfachter Arduino Uno von oben. Das Gate kommt an Pin 13, f&uuml;r die Aufgabe an Pin 6 (~6). Die LED bekommt Strom von 5V an der Stromleiste unten, die Source geht an GND daneben. Beinchen des IRLZ14 von vorne (Schrift sichtbar): G, D, S.</figcaption></figure><br/><p><strong>Aufgabe</strong></p><ul><li><p>Ersetze LED_BUILTIN im Blink-Code durch 6 und verbinde das Gate des FET mit Pin 6. Teste die Schaltung.</p></li><li><p>Gib den Code einer KI mit der Anweisung, das Blinken mit analogWrite() an Pin 6 in ein Ein- und Ausdimmen zu verwandeln. Zum Dimmen braucht es einen PWM-Pin (auf dem Board mit ~ markiert), darum Pin 6.</p></li></ul>"
               }
             ]
           }
