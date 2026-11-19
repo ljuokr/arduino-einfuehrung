@@ -913,7 +913,7 @@
             "blocks": [
               {
                 "type": "html",
-                "html": "<p><strong>Vorbereitung</strong></p><ul><li><p>Baue die Schaltung gemäss den Kommentaren im Code auf.</p></li><li><p>Lade den Code auf den Arduino und teste diesen. Ein Servo sollte sich nun mit der X-Achse des Joysticks bewegen lassen.</p></li></ul><br/>"
+                "html": "<p><strong>Vorbereitung</strong></p><ul><li><p>Baue die Schaltung gemäss den Kommentaren im Code auf. 5V und GND verteilst du über die Plus- und Minus-Schiene des Breadboards.</p></li><li><p>Lade den Code auf den Arduino und teste diesen. Ein Servo sollte sich nun mit der X-Achse des Joysticks bewegen lassen.</p></li></ul><br/>"
               },
               {
                 "type": "code",
