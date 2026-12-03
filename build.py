@@ -397,6 +397,26 @@ document.addEventListener('click', e => {
 
 // Beim Drucken alles aufklappen
 addEventListener('beforeprint', () => document.querySelectorAll('details').forEach(d => d.open = true));
+
+// Anonyme Aufrufzaehlung mit GoatCounter als Zaehlpixel, ohne fremdes Skript. Gezaehlt wird die
+// Unterseite (Hash bis zum ersten /), nicht die Sprungmarke darin. Nur auf der veroeffentlichten
+// Seite, heruntergeladene Kopien und lokale Tests senden nichts.
+(() => {
+  if (location.protocol !== 'https:' || location.hostname === 'localhost' || location.hostname.startsWith('127.')) return;
+  let zuletzt = '';
+  const zaehle = referrer => {
+    const hash = location.hash.split('/')[0];
+    const pfad = location.pathname + hash;
+    // Der Skip-Link ist keine Unterseite
+    if (hash === '#main' || pfad === zuletzt) return;
+    zuletzt = pfad;
+    new Image().src = 'https://lujokr.goatcounter.com/count?p=' + encodeURIComponent(pfad)
+      + '&t=' + encodeURIComponent(document.title) + '&r=' + encodeURIComponent(referrer)
+      + '&rnd=' + Math.random().toString(36).slice(2);
+  };
+  zaehle(document.referrer);
+  addEventListener('hashchange', () => zaehle(''));
+})();
 """
 
 
