@@ -414,7 +414,15 @@ addEventListener('beforeprint', () => document.querySelectorAll('details').forEa
       + '&t=' + encodeURIComponent(document.title) + '&r=' + encodeURIComponent(referrer)
       + '&rnd=' + Math.random().toString(36).slice(2);
   };
-  zaehle(document.referrer);
+  // Wer ueber die Ordner-Adresse kommt, landet via index.html hier, und der Browser nennt diese
+  // Weiterleitung als Herkunft. index.html gibt darum die echte Herkunft im Tab mit.
+  let herkunft = document.referrer;
+  try {
+    const mitgegeben = sessionStorage.getItem('herkunft');
+    sessionStorage.removeItem('herkunft');
+    if (mitgegeben !== null) herkunft = mitgegeben;
+  } catch {}
+  zaehle(herkunft);
   addEventListener('hashchange', () => zaehle(''));
 })();
 """

@@ -2,7 +2,12 @@
 <html lang="de-CH">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="refresh" content="0; url=arduino.html">
+<script>
+// Echte Herkunft fuer die Aufrufzaehlung mitgeben, sonst meldet die Zielseite diese Weiterleitung
+try { sessionStorage.setItem('herkunft', document.referrer); } catch {}
+location.replace('arduino.html' + location.hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=arduino.html"></noscript>
 <title>Arduino</title>
 </head>
 <body>
